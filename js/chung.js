@@ -263,7 +263,7 @@ function giaHienThi(mon) {
 // ================= 4. GIỎ HÀNG =================
 // Giỏ hàng là mảng, mỗi phần tử có dạng: { id: 5, soLuong: 2 }
 
-// Mỗi tài khoản khách có giỏ riêng: jb_gioHang_<id>. Chưa đăng nhập dùng giỏ tạm "jb_gioHang".
+// Mỗi tài khoản khách có giỏ riêng: jb_gioHang_<id>. Chưa đăng nhập thì không thể thêm hàng vào giỏ
 // Nhân viên / quản trị viên không có giỏ hàng (không được đặt món).
 function khoaGioHang() {
     var nguoi = layNguoiDangNhap();
@@ -447,7 +447,7 @@ function layTamTinh() {
 function capNhatSoLuongGio() {
     var o = document.getElementsByClassName("jb-cart-n");
     for (var i = 0; i < o.length; i++) {
-        o[i].textContent = tongSoMon();
+        o[i].textContent = layDongGio().length //tongSoMon() //số lượng món trong giỏ hàng;
     }
 }
 

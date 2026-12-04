@@ -1,5 +1,4 @@
 /* ===== DỮ LIỆU MẪU CỦA WEBSITE =====
-   5 combo đầu lấy từ trang thực đơn Jollibee, các món còn lại là dữ liệu minh họa.
    Muốn thêm/sửa món ăn, khuyến mãi thì sửa ngay trong file này.
    (Tin tức, cửa hàng, banner, đầu trang, chân trang được viết thẳng trong các file html.) */
 var DU_LIEU = {
