@@ -18,7 +18,7 @@ Mở `html/trangchu.html` bằng trình duyệt (hoặc `index.html`, hoặc Liv
 
 - `css/chung.css`: giao diện dùng chung (lưới, nút, biểu mẫu, header, footer, thẻ món ăn, hộp thoại).
 - `js/chung.js`: dữ liệu localStorage, giỏ hàng, đơn hàng, tài khoản, header/footer dùng chung.
-- `js/dulieu.js`: dữ liệu mẫu (5 combo lấy từ trang thực đơn Jollibee, còn lại là dữ liệu minh họa).
+- `js/dulieu.js`: dữ liệu mẫu lấy từ trang thực đơn Jollibee.
 
 ## Tài khoản thử
 - Quản trị: `admin@jollibee.vn` / `admin123`
